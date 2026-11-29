@@ -1,0 +1,50 @@
+# Build (C++/CUDA)
+build/
+.vs/
+.vscode/
+*.obj
+*.exe
+*.pdb
+
+# Dados de entrada (baixados e convertidos localmente; ver data/MANIFEST.txt)
+data/raw/
+data/bin/
+data/cache/
+
+# Saidas: medicoes, contadores, figuras, tabelas e logs
+results/
+runs/
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Textos (o artigo vai so em PDF)
+ed/
+artigo/
+*.tex
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+*.pptx
+*.mp4
+*.webm
+*.wav
+
+# Credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+*~

@@ -1,0 +1,11 @@
+# Recriar: conda env create -f environment.yml   |   Usar: conda run -n busca-vizinho python -I <script>
+name: busca-vizinho
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.4
+  - pandas=3.1.1
+  - matplotlib=3.11.2
+  - fonttools=4.68.0  # fontes embutidas nos PDFs: com outra versao, os bytes mudam

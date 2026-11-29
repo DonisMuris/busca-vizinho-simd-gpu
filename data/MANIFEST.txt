@@ -1,0 +1,33 @@
+# arquivo	bytes	sha256	origem
+raw/bunny.tar.gz	4894286	a5720bd96d158df403d153381b8411a727a1d73cff2f33dc9b212d6f75455b84	http://graphics.stanford.edu/pub/3Dscanrep/bunny.tar.gz
+raw/lucy.tar.gz	321969388	c4beb1f7bfa965643bbbf889bd1849a4b4b955e95c731941be61e6edac65616a	https://graphics.stanford.edu/data/3Dscanrep/lucy.tar.gz
+raw/bunny/data/bun.conf	916	-	extraído de bunny.tar.gz
+raw/bunny/data/bun000.ply	1988159	-	extraído de bunny.tar.gz
+raw/bunny/data/bun045.ply	1965799	-	extraído de bunny.tar.gz
+raw/bunny/reconstruction/bun_zipper.ply	3033195	-	extraído de bunny.tar.gz
+raw/lucy.ply	533059290	-	extraído de lucy.tar.gz
+bin/bun045_raw.bin	481164	a257e4bba58d5bc14ffb4657a0503bdf3ea41e717606c902fadc51e7c74652e6	convert.py (seed 20261109)
+bin/bunny_pose.txt	325	e969a40b5a8fd4305b3a3dde48c49bcbcc5543ce1458102923bbd2f09da6cee0	convert.py (seed 20261109)
+bin/bunny_qry.bin	481164	8d7aecca87a5cf344e824f455aa8e2edc9449b58cc485c1f4ae3304c1fff255d	convert.py (seed 20261109)
+bin/bunny_ref.bin	483072	cfe19961eb8fec8e041570c30a97c9ffe6bb2904eedcc1f67e4b5295bc919ef6	convert.py (seed 20261109)
+bin/lucy_qry_n14.bin	12582912	979a8e6d08ec3dc6025713074ae809ff27341312df729a22336d1f91b51f139d	convert.py (seed 20261109)
+bin/lucy_qry_n15.bin	12582912	e5dcbe375e8160969475999f2185266e93b6ef1133ddf4824f9f66b679c43277	convert.py (seed 20261109)
+bin/lucy_qry_n16.bin	12582912	84579035a64293bea5f140362852797e26b6ba6b06f5d02670895867cc80eba1	convert.py (seed 20261109)
+bin/lucy_qry_n17.bin	12582912	9d74590b0d3048d88d405853048b0af6b5bf0fafc863b9cd9e28081c548ae42f	convert.py (seed 20261109)
+bin/lucy_qry_n18.bin	12582912	4e281c86dc0b2673488292b79513286b909832dbe8094b9d6d307df13f2a198a	convert.py (seed 20261109)
+bin/lucy_qry_n19.bin	12582912	3e229551a37e7060a4149d764995c7fb455e5a6eab11c129a89977197d10374e	convert.py (seed 20261109)
+bin/lucy_qry_n20.bin	12582912	921590af03c1f3f25059bd7316ca01ebbc2f738662d5f4709cfb0326127fca7b	convert.py (seed 20261109)
+bin/lucy_qry_n21.bin	12582912	876ab7fd857ea0aa2ea5624957ddb5cd98c29c89236cc0fc83c8fbf15048d2c6	convert.py (seed 20261109)
+bin/lucy_qry_n22.bin	12582912	677ef68ebab457727921c14ac4562f01302204539963181687faf96a4c97eab8	convert.py (seed 20261109)
+bin/lucy_qry_n23.bin	12582912	dd6b90c9757d69e2e145364a9f22dca254a32aa743c9e391f4358b7bcc4b7c86	convert.py (seed 20261109)
+bin/lucy_ref_n14.bin	196608	4fe82c07e313a7e2d46704eaab614320f1a80c5e10167de1450b5d982666a6de	convert.py (seed 20261109)
+bin/lucy_ref_n15.bin	393216	c4e4cd09af532261b74b294e940410203226d0a643901e48520bea4f3faeee17	convert.py (seed 20261109)
+bin/lucy_ref_n16.bin	786432	7fc38441b8a007e680caa18d684853bf6ea26f674324509ba2c347e1a1bb874b	convert.py (seed 20261109)
+bin/lucy_ref_n17.bin	1572864	70e02686a92c52fe52396b0c73474b4646d77dbf7f587e999d54ded18281f8f0	convert.py (seed 20261109)
+bin/lucy_ref_n18.bin	3145728	12b81b879650d420b09ff6de32ab024f75b3e50870c6a1f6277195c2de7b2b39	convert.py (seed 20261109)
+bin/lucy_ref_n19.bin	6291456	b54d7ba8b7d6fd30297d199e9456da44b0708c9f7afad930eebaac963f079c75	convert.py (seed 20261109)
+bin/lucy_ref_n20.bin	12582912	b415dd8d382e7de46053190b80ab2422f6a5e31e7d9344001fe579472a6663b4	convert.py (seed 20261109)
+bin/lucy_ref_n21.bin	25165824	9c18a3a52340fdc8b8aea0cfbf03df0a9b67b99103c7353f36100e8912a6a3b4	convert.py (seed 20261109)
+bin/lucy_ref_n22.bin	50331648	2b75ba4077ed56af69d5626d9d43e945752afbc686907e81c45b8a272843cf96	convert.py (seed 20261109)
+bin/lucy_ref_n23.bin	100663296	e357b7e01d0ceee0d3a224b743b41efa2d3822955a4cfbb3332b980ad29b00dc	convert.py (seed 20261109)
+bin/meta.csv	896	4e85e256b1d35716ea61c4199e2eab80ceec1d9500164a6e617daf5de90149d1	convert.py (seed 20261109)
